@@ -1,0 +1,11 @@
+[
+  {
+    "site": "gallocanta",
+    "date": "2026-12-10",
+    "kind": "eutrofizacion",
+    "severity": "alta",
+    "message": "Pico de NDCI 0.608 en los últimos 20 días, por encima de los picos habituales en estas fechas (0.363 es el percentil 90 de 58 ventanas de años anteriores), con el 97 % de la lámina por encima de 0.2. Supera además el umbral de floración algal de la literatura.",
+    "value": 0.6084,
+    "reference": 0.36333000000000004
+  }
+]
