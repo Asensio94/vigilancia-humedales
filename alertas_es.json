@@ -1,0 +1,20 @@
+[
+  {
+    "site": "tablas-daimiel",
+    "date": "2026-12-13",
+    "kind": "eutrofizacion",
+    "severity": "alta",
+    "message": "Pico de NDCI 0.300 en los últimos 20 días, por encima de los picos habituales en estas fechas (0.239 es el percentil 90 de 16 ventanas de años anteriores), con el 69 % de la lámina por encima de 0.2. Supera además el umbral de floración algal de la literatura.",
+    "value": 0.2998,
+    "reference": 0.2393
+  },
+  {
+    "site": "gallocanta",
+    "date": "2026-12-15",
+    "kind": "eutrofizacion",
+    "severity": "alta",
+    "message": "Pico de NDCI 0.630 en los últimos 20 días, por encima de los picos habituales en estas fechas (0.371 es el percentil 90 de 63 ventanas de años anteriores), con el 96 % de la lámina por encima de 0.2. Supera además el umbral de floración algal de la literatura.",
+    "value": 0.6304,
+    "reference": 0.37138000000000004
+  }
+]
