@@ -1,0 +1,11 @@
+[
+  {
+    "site": "grand-lieu",
+    "date": "2026-12-18",
+    "kind": "desecacion",
+    "severity": "alta",
+    "message": "Lámina de agua de 1194 ha (mediana de 1 obs.), por debajo del percentil 10 histórico para estas fechas (1271 ha; mediana 2120 ha, n=34).",
+    "value": 1194.0,
+    "reference": 1270.86
+  }
+]

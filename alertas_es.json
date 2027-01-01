@@ -1,0 +1,29 @@
+[
+  {
+    "site": "donana",
+    "date": "2026-12-26",
+    "kind": "desecacion",
+    "severity": "alta",
+    "message": "Lámina de agua de 8288 ha (mediana de 4 obs.), por debajo del percentil 10 histórico para estas fechas (8350 ha; mediana 9808 ha, n=42).",
+    "value": 8288.099999999999,
+    "reference": 8350.13
+  },
+  {
+    "site": "tablas-daimiel",
+    "date": "2026-12-28",
+    "kind": "eutrofizacion",
+    "severity": "alta",
+    "message": "Pico de NDCI 0.300 en los últimos 20 días, por encima de los picos habituales en estas fechas (0.244 es el percentil 90 de 14 ventanas de años anteriores), con el 59 % de la lámina por encima de 0.2. Supera además el umbral de floración algal de la literatura.",
+    "value": 0.2998,
+    "reference": 0.24418000000000004
+  },
+  {
+    "site": "gallocanta",
+    "date": "2026-12-15",
+    "kind": "eutrofizacion",
+    "severity": "alta",
+    "message": "Pico de NDCI 0.630 en los últimos 20 días, por encima de los picos habituales en estas fechas (0.371 es el percentil 90 de 63 ventanas de años anteriores), con el 96 % de la lámina por encima de 0.2. Supera además el umbral de floración algal de la literatura.",
+    "value": 0.6304,
+    "reference": 0.37138000000000004
+  }
+]
